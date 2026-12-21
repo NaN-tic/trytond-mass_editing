@@ -50,8 +50,7 @@ class MassEditingTestCase(ModuleTestCase):
                 active_model='party.party',
                 active_ids=[party1.id, party2.id],
                 ):
-            session_id, _, _ = MassEditingWizard.create()
-            masseditig = MassEditingWizard(session_id)
+            masseditig = MassEditingWizard()
             masseditig.start.selection_name = 'set'
             masseditig.start.name = 'Pepe'
             masseditig.transition_update()
