@@ -110,3 +110,19 @@ msgstr "Cancelar"
 msgctxt "wizard_button:mass.editing.wizard,start,update:"
 msgid "Apply"
 msgstr "Aplicar"
+
+msgctxt "field:mass.editing,model_name:"
+msgid "Model Name"
+msgstr "Nombre del modelo"
+
+msgctxt "model:mass.editing,string:"
+msgid "Mass Editing"
+msgstr "Actualización masiva"
+
+msgctxt "model:mass.editing-ir.model.field,string:"
+msgid "Mass Editing - Model Field"
+msgstr "Campos de actualización masiva"
+
+msgctxt "model:mass.editing.wizard.start,string:"
+msgid "Mass Editing Wizard Start"
+msgstr "Inicio del asistente de actualización masiva"
